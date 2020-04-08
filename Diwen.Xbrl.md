@@ -8,3 +8,6 @@ A normal use case for creating a XBRL instace would be roughly to:
 3. Add Contexts and fill with explicit and typed members
 4. Add Facts that reference the contexts and units
 5. Output the Instance to file
+
+This of course means that the software that is creating the Instance already has to have all the necessary information in the correct form with regards to the taxonomy used, or some way of translating or mapping it. 
+For example the library has no concept of table based model, so any axis coordinates need to be converted to dimensional members.
