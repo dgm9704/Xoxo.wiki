@@ -19,4 +19,9 @@ In the other direction:
 4. Go through all the facts and link their values with the contexts in the target system
 
 There are two additional use cases:
+
 Comparing of two Instances for testing or other purposes can be done with simple call, and it produces a report with any differences. Comparison is ”intelligent” in such a way that it disregards superficial things like ids and ordering that can vary, and takes into account the actual references, members, values and so on. The comparison has some possible adjustments, for eaxmple to leave out optional metadata.
+
+Generating XBRL Instance from Inline XBRL.
+(This is a new feature that has not been throughly tested.)
+It takes a XHTML file and selects or converts any relevant information and produces an Instance. That instance can then be handled further normally just like it would have read from a file. At the moment it can only handle 1->1 XHTML->XBRL, and there is very little if any error handling.
