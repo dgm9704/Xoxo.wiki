@@ -1,0 +1,1 @@
+Diwen.Xbrl is a .NET class library for low-level stand-alone handling of XBRL instances. It is focused on the serialization and deserialization of an object graph. 
