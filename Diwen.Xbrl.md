@@ -4,10 +4,16 @@ Diwen.Xbrl is a .NET class library for low-level stand-alone handling of XBRL in
 
 A normal use case for creating a XBRL instace would be roughly to:
 1. Create a new Instance object
-2. Add taxonomy related information such as entrypoint, namespaces for dimensions and domains, units, etc
+2. Add taxonomy related information such as entrypoint, namespaces for dimensions and domains, units, filing indicators etc
 3. Add Contexts and fill with explicit and typed members
 4. Add Facts that reference the contexts and units
 5. Output the Instance to file
 
 This of course means that the software that is creating the Instance already has to have all the necessary information in the correct form with regards to the taxonomy used, or some way of translating or mapping it. 
-For example the library has no concept of table based model, so any axis coordinates need to be converted to dimensional members.
+For example any axis coordinates of a table based model would need to be converted to dimensional members.
+
+In the other direction:
+1. Import an Instance from file
+2. Read information about the entry point, filing indicators, units etc
+3. Go through all contexts and translate their content into a meaningful reference in the target system
+4. Go through all the facts and link their values with the contexts in the target system
